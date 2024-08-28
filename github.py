@@ -1,0 +1,1 @@
+print("işini en iyi yapan bir bilgisayar mühendisi olucam.")
